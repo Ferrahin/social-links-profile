@@ -1,0 +1,86 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: hsl(0, 0%, 8%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.social-container {
+    max-width: 400px;
+    margin: auto;
+    background-color: hsl(0, 0%, 12%);
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.avatar-jessica {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.author {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.author > p:first-of-type {
+    margin-top: 0;
+    font-size: 12px;
+    color:  hsl(75, 94%, 57%);
+    font-weight: 600;
+}
+
+.author > p:last-of-type {
+    font-size: 11px;
+    color: hsl(0, 0%, 100%);
+}
+
+.author > h2 {
+    margin-bottom: 0;
+    color:  hsl(0, 0%, 100%);
+    font-size: 500;
+}
+
+.links-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.profile {
+    height: 30px;
+    background-color: hsl(0, 0%, 20%);
+    border: 1px solid hsl(0, 0%, 20%);
+    border-radius: 5px;
+    color: hsl(0, 0%, 100%);
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.profile:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 8%);
+}
+
+@media (max-width: 375px) {
+  body {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 1440px) {
+  body {
+    font-size: 24px;
+  }
+}
